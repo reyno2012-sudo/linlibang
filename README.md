@@ -2,6 +2,28 @@
 
 这是一个「社区互助 + Agent 发单 + 信用风控」原型，包含移动端首页、居民端任务发布、工具借用、候选人匹配、订单履约、用户信用分和高风险场景安全管控。
 
+## 界面预览
+
+### 首页
+
+![邻里帮移动端首页](screenshots/01-home-iphone-landscape.png)
+
+### AI 助手
+
+![AI 助手对话与任务整理](screenshots/02-ai-assistant-iphone-landscape.png)
+
+### 跑腿互助
+
+![跑腿服务选择与下单](screenshots/03-errand-service-iphone-landscape.png)
+
+### 社区 BBS
+
+![社区帖子与回复](screenshots/04-community-bbs-iphone-landscape.png)
+
+### NeighborTrust 托管演示
+
+![Monad 测试网托管入口](screenshots/05-monad-escrow-iphone-landscape.png)
+
 ## 已实现
 
 - 移动端首页：暖白背景、社区感 Hero、快捷入口、附近动态、底部导航。
